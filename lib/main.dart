@@ -6,12 +6,12 @@ void main() {
 }
 
 class MemeApp extends StatelessWidget {
-  MemeApp({super.key});
+  const MemeApp({super.key});
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Meme App',
-      theme: ThemeData(primarySwatch: Colors.blue),
+      theme: ThemeData(primarySwatch: Colors.red),
       home: Memehomepage(),
     );
   }

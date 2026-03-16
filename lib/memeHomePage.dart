@@ -78,7 +78,9 @@ class _MemehomepageState extends State<Memehomepage> {
                 height: 350,
                 width: double.infinity,
                 decoration: BoxDecoration(
-                  border: Border.all(color: Colors.grey.shade300),
+                  border: Border.all(
+                    color: const Color.fromARGB(255, 52, 5, 67),
+                  ),
                   borderRadius: BorderRadius.circular(15),
                 ),
                 child: isLoading
